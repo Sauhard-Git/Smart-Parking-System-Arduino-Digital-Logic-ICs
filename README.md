@@ -163,27 +163,25 @@ The 7447 is a BCD-to-7-segment decoder/driver.
 
 ### Complete Hardware Setup
 
-![Smart Parking Project Front View](images/project-front.jpg)
+<img width="3000" height="2250" alt="project-top" src="https://github.com/user-attachments/assets/750606aa-62da-4c8d-bf9a-c69e764983e1" />
+
 
 ### Component Arrangement
 
-![Smart Parking Component View](images/project-top.jpg)
-
-### Digital Logic IC Integration
-
-![Working Display](images/working-display.jpg)
+<img width="3000" height="2250" alt="project-front" src="https://github.com/user-attachments/assets/44285ca3-f36f-4c4e-ab9a-e88dbb15edbd" />
 
 ## 🔌 Circuit Diagram
 
 The circuit diagram represents the integration of Arduino Uno, IR sensors, 74HC191 counter, 7447 decoder, servo motor, LCD and 7-segment display.
 
-![Smart Parking Circuit Diagram](images/circuit-diagram.png)
+<img width="1600" height="955" alt="circuit-diagram" src="https://github.com/user-attachments/assets/d1d9d838-7a38-4365-be79-10493671100b" />
+
 
 ## 🎥 Working Demonstration
 
 Watch the working demonstration of the upgraded Smart Parking Management System.
 
-[▶️ Click Here to Watch the Project Demo](videos/smart-parking-demo.mp4)
+https://github.com/user-attachments/assets/b6ff1ca6-9bc8-4771-8347-9ba97c573d0f
 
 ## 💻 Source Code
 
